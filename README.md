@@ -88,7 +88,13 @@ cd backend
 npm install
 ```
 
-Create `.env` in the `backend/` folder:
+Create `.env` in the `backend/` folder (copy from `.env.example`):
+
+```bash
+cp backend/.env.example backend/.env
+```
+
+Then fill in your values:
 
 ```env
 PORT=5000
