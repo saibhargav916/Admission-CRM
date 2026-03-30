@@ -135,7 +135,7 @@ const ApplicantPage = () => {
                 </div>
                 <div className="form-group">
                   <label className="form-label">Phone</label>
-                  <input className="form-input" name="phone" value={form.phone} onChange={handleChange} placeholder="10-digit number" />
+                  <input className="form-input" name="phone" type="tel" pattern="[0-9]{10}" value={form.phone} onChange={handleChange} placeholder="10-digit number" />
                 </div>
                 <div className="form-group">
                   <label className="form-label">Category</label>
@@ -255,7 +255,7 @@ const ApplicantPage = () => {
           <div className="filter-bar">
             <input
               className="form-input" style={{ maxWidth: 240 }}
-              placeholder="🔍 Search by name or email..."
+              placeholder="Search by name or email..."
               value={search} onChange={(e) => { setSearch(e.target.value); fetchApplicants(1); }}
             />
             <select className="form-select" style={{ maxWidth: 140 }} value={filterQuota} onChange={(e) => { setFilterQuota(e.target.value); fetchApplicants(1); }}>
